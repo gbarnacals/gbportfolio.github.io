@@ -106,7 +106,6 @@ function plusSlides(n) {
 // Thumbnail image controls
 function currentSlide(n) {
   showSlides(slideIndex = n);
-}
 let slideIndex = 0;
 showSlides();
 
@@ -119,9 +118,7 @@ function showSlides() {
   slideIndex++;
   if (slideIndex > slides.length) {slideIndex = 1}
   slides[slideIndex-1].style.display = "block";
-  
-  // CHANGE THIS NUMBER: Time is in milliseconds (e.g., 3000 = 3 seconds)
-  setTimeout(showSlides, 3000); 
+  setTimeout(showSlides, 2000); // Change image every 2 seconds
 }
 </script>
 <body>
